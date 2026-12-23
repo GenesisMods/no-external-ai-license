@@ -1,0 +1,231 @@
+Copyright (c) [YEAR OR RANGE] [RIGHTS HOLDERS]
+ALL RIGHTS RESERVED
+
+The respective copyright holders reserve all rights in the material covered by this policy,
+except as expressly granted below, under separate valid grants, or as required by law.
+
+Public availability of the source code does not constitute
+a waiver of copyright or an unrestricted grant of rights.
+
+------------------------------------------------------------
+
+NO EXTERNAL AI SOURCE LICENSING POLICY
+Version 1.0
+
+Original project: [PROJECT NAME AND URL]
+Project organization: [ORGANIZATION OR INDIVIDUAL OWNER]
+Original AI approvers: [AUTHORIZED ORIGINAL AUTHORS OR PROJECT OWNERS]
+Permission requests: [CONTACT EMAIL OR URL]
+
+Using the software
+
+Users and server operators may install, configure, run, and host the official release, use all its features
+and bundled assets, and share screenshots and recordings of ordinary use, including gameplay. These rights
+apply with or without independent add-ons. Ordinary use requires no separate approval, source publication,
+change log, or attribution. Section 5 does not restrict ordinary use, built-in features, or accessibility
+tools. It still applies to scraping and AI processing of project files.
+
+Developers may use, change, share, and sell Code under these terms. Distribute derivatives with matching
+source and a dated summary of changes. Independent add-ons may use their own licenses. External AI assistance
+requires prior written permission under section 6. Ordinary search indexing is permitted under section 5.
+Section 7 covers Creative Assets.
+
+1. Scope
+
+Each rights holder retains ownership and offers these terms only for material they own or are authorized to
+license. "You" means the individual or legal entity exercising these permissions. If you act for an entity,
+these conditions also apply to its use through its personnel.
+
+Code includes the original project's source and compiled code, scripts, shader programs, build files,
+configuration, and technical documentation offered under this license. It includes covered portions of copies,
+excerpts, translations, and modified versions, including contributions distributed under section 3 at every
+generation.
+
+Creative Assets include artwork, textures, sprites, icons, logos, models, meshes, rigs, animations, authored
+visual effects, music, recordings, sound effects, video, narrative text, and their editable source files.
+Classification follows the content, even inside an archive, binary, or mixed file. For example, shader
+instructions are Code and an embedded texture is a Creative Asset. An express designation by the relevant
+rights holder controls in ambiguous cases.
+
+Project Materials means the Code and Creative Assets together. Separately licensed third-party material
+remains under its own terms. This license text may be copied and shared with or without the Code.
+
+2. Basic permissions
+
+Permission is hereby granted, free of charge, to anyone obtaining the Code to use, study, copy, compile,
+run, modify, merge, publish, distribute, and sell it, subject to the conditions of this license. Each rights
+holder grants these nonexclusive rights worldwide for the term of copyright. The grant is irrevocable while
+you comply with this license. You need not publish private changes.
+
+A "covered work" means the unmodified Code or a work derived from it. To "convey" a covered work means to
+provide a copy to another person or legal entity. You may operate a service without conveying the work if
+users receive no copy. Delivering client code counts as conveyance. Linking to a download and the limited
+provider processing permitted by section 6 do not. Output is covered only insofar as it contains Project
+Materials, subject to the user permissions above.
+
+3. Conveying verbatim copies and modified versions
+
+You may convey a covered work in source or object form without separate approval under the conditions below.
+You may charge any price for each copy, give copies away, and offer paid support or warranty protection.
+
+(a) Notices. Give each recipient a copy of this license. Keep all copyright, attribution, license, and
+    warranty notices intact, including existing legal notices in interactive interfaces. Do not misrepresent
+    authorship, endorsement, or the origin of a copy.
+(b) Modified versions. The work must carry prominent notices identifying it as modified, with the relevant
+    dates and a summary of changes. A dated changelog accompanying the work suffices. Retain earlier notices
+    and clearly mark unofficial builds.
+(c) Licensing the whole work. License the entire derivative work, including your changes, under this same
+    license. Preserve sections 5 and 6 and the original project, organization, approvers, and contact above.
+    Mere aggregation with separate, independent works does not extend this license to those works. Section 4
+    addresses independent add-ons.
+(d) Object code. When conveying a compiled version, supply the Corresponding Source for that exact version
+    at no additional charge. Include it with the copy or provide equivalent access to the source alongside
+    the download for as long as you offer that version.
+(e) Downstream recipients. Each recipient automatically receives a license from the respective rights holders
+    to run, modify, and convey the covered work on these terms, including free or paid redistribution.
+    Sublicensing is not permitted. You may not impose further restrictions, royalties, or technical barriers
+    on the exercise of those rights.
+
+"Corresponding Source" means the preferred editable form of the covered work, including changes, interface
+definitions, scripts, and instructions necessary to build, install, run, and modify it. You may omit standard
+tools, system libraries, and Creative Assets. Identify external dependencies and explain how to supply any
+required assets separately. Section 7 applies even when assets are packaged with the Code.
+
+If you cannot meet these conditions, you may not convey the covered work under this license.
+
+4. Independent add-ons
+
+You may develop, publish, license, and sell your own independent add-ons under terms you choose, without
+asking permission. This includes plug-ins, integrations, and compatibility patches. You may require users to
+install the original project separately.
+
+For purposes of this license an add-on remains independent if it uses interfaces to interact with the project
+without copying or adapting its implementation or bundling its Creative Assets. Runtime use of assets under
+section 7 preserves add-on independence. You may use API names, declarations, signatures, event hooks,
+dependency identifiers, and data formats as needed for interoperability. Linking to the project, calling it at
+runtime, or implementing an interface alone does not subject your own code to section 3.
+
+If you ship a separate copy of the project alongside your add-on, sections 3 and 7 apply to it. If you
+incorporate or adapt covered implementation code into your add-on, section 3 applies to the resulting
+derivative work as a whole. Calling a fork an add-on does not change those conditions. Sections 5 and 7
+continue to govern your handling of Project Materials. They do not govern your own independent code or assets.
+
+5. AI exclusion and reservation of rights
+
+Excluded uses. Except for ordinary search as defined below and the exceptions in section 6, all grants
+exclude the following uses of Project Materials, in whole or in part, directly or through another party.
+
+- Scraping or harvesting Project Materials through crawlers, bots, agents, or other automated means, including
+  to build a corpus or dataset.
+- Allowing an AI agent or model to access, read, retrieve, execute, analyze, review, generate changes to, or
+  otherwise process Project Materials. This includes prompts, pasted snippets, background editor context, code
+  completion, chat assistants, and autonomous coding tools.
+- Feeding Project Materials to AI to copy, port, translate, rewrite, or reproduce any part of the project,
+  including through intermediate summaries or successive prompts. Renaming symbols, changing languages, or
+  editing the output does not excuse the prohibited use.
+- Using Project Materials to create AI datasets, embeddings, retrieval indexes, or synthetic training
+  examples, or to develop, train, fine-tune, distill, evaluate, or benchmark AI systems.
+
+Ordinary search. Web and repository search services may crawl, index, and rank publicly available Project
+Materials and display links and brief snippets to help people find them. This permission is limited to search
+and does not extend to model training, generative AI answers, coding agents, or redistribution of datasets.
+
+No pass-through. You may not knowingly supply Project Materials to another party for an excluded use.
+Publishing a compliant copy under section 3 does not by itself violate this provision. No recipient acquires
+permission for an excluded use by obtaining a copy from a third party.
+
+These limits apply to local and hosted systems, to research and commercial uses, and even if the system
+retains nothing and never trains on its inputs. AI systems include generative models, other machine-learning
+models, and agents using them.
+
+Ordinary non-AI tools may support permitted activities, including Git clones, dependency downloads, local
+indexing, compilation, formatting, testing, static analysis, continuous integration, release packaging, and
+backups. These uses do not authorize harvesting or AI processing. You may use AI on independently written work
+if the AI has no access to Project Materials and does not process them.
+
+The rights holders expressly reserve text and data mining rights to the extent permitted by law, including
+under Article 4(3) of Directive (EU) 2019/790 where applicable, subject to the permissions above and the
+exceptions in section 6.
+
+6. Who may authorize AI use
+
+Internal project work. The original project organization and its authorized team members may perform the
+activities in section 5 for the original project, within their assigned roles and while authorized. This
+covers official work done in a development fork. It does not cover a team member's independent fork or
+unrelated project.
+
+External AI assistance. For work outside the internal exception, you may use AI on Code only after one
+original source author or project owner listed above gives you express written permission. One approval
+suffices for all material the approver has authority to cover. If their authority covers only part of the
+Code, exclude the rest or obtain the remaining permissions first. An email or other verifiable written record
+is sufficient.
+
+The approval must identify the recipient, project or fork, covered Code, permitted tools or providers, and
+allowed tasks. Rewriting, porting, translating, or reproducing implementation code requires specific approval
+for that activity. A general review or debugging approval does not cover it. Follow any time limits and other
+conditions in the approval. Permission for assistance excludes scraping, dataset creation, and model training
+or evaluation.
+
+No inherited approval. Forking, contributing, receiving a copy, or administering a repository grants no
+authority to approve AI use of upstream Code. A fork cannot change the original approvers or authorize itself.
+An approval covers only its named recipient and scope. It cannot be transferred or sublicensed and does not
+pass to other contributors, recipients, or later forks. Even an authorized rewrite remains subject to section
+3 to the extent it is a derivative.
+
+Providers and assets. Both internal and approved external users may use a hosted provider only when authorized
+to share the covered material with it and its terms limit processing to the permitted task without independent
+reuse or training. Neither exception grants any rights in Creative Assets or third-party material.
+
+7. Creative Assets — All Rights Reserved
+
+The respective owners reserve all rights in Creative Assets except for these limited permissions.
+
+- Users and server operators may load, display, play, and record bundled assets during ordinary use of
+  the official release as described above.
+- Independent add-ons may reference and reuse unmodified assets from the separately installed official
+  release at runtime, including for new features. For example, an add-on may display an existing icon
+  or play an existing sound through the project's interfaces. This permission also applies to paid add-ons.
+
+These permissions include the copies needed for those uses. Extracting, repackaging, modifying, distributing,
+or selling assets separately or in another package requires prior express written permission from the relevant
+asset owners. The same requirement applies to AI processing of assets.
+
+Developers and distributors of custom builds, modified versions, forks, or unofficial redistributions of the
+software must obtain prior express written permission from the relevant asset owners to include or use the assets,
+even by reference. This applies even if the assets are unchanged. Permission to distribute Code or use AI on
+Code grants no additional asset rights.
+
+8. Reserved rights, termination, and severability
+
+Nothing here limits rights you have independently under applicable law, including fair use, fair dealing, and
+mandatory exceptions, or under a separate valid grant. No trademark rights are granted. Rights not expressly
+granted are reserved.
+
+Your permissions under this license end automatically upon breach. Stop the unauthorized activity immediately.
+For a first, unintentional breach, permissions resume when you fully remedy it within 30 days after discovery
+or written notice, whichever comes first. Otherwise reinstatement requires written consent from the affected
+rights holders. Termination leaves compliant recipients' independent rights intact.
+
+Severability and fallback. If a court of competent jurisdiction issues a binding ruling that a provision is
+invalid or unenforceable, the unaffected provisions remain in force. The conditions on redistribution and
+source availability in section 3, AI and scraping in sections 5 and 6, and asset use in section 7 are
+essential to the permissions they govern. If such a condition cannot lawfully be enforced, the corresponding
+permission does not extend to the use that condition would have excluded, to the extent permitted by law.
+
+If the ruling invalidates this license as a whole, no permission is granted under it where the ruling
+applies. All Rights Reserved, subject to applicable law and separate valid grants. Public access to source
+code alone grants no additional rights.
+
+9. Disclaimer of warranty and limitation of liability
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
